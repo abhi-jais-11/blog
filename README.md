@@ -40,19 +40,6 @@ A modern, responsive **technology blog website** where I share tutorials, guides
 **Deployment**
 - Netlify
 
----
-
-## ✍️ Blog Topics
-
-- HTML5 & CSS3 fundamentals
-- JavaScript (ES6+) concepts
-- Bootstrap & responsive design
-- Python programming
-- Django framework
-- UI/UX design basics
-- Icons integration (Font Awesome)
-- Web animations & transitions
-- Real-world project explanations
 
 ---
 
