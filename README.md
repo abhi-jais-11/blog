@@ -1,9 +1,9 @@
-# 📝 Tech Blog – Abhinav Jaiswal
+# 📝 Abhi's Blog – Abhinav Jaiswal
 
 A modern, responsive **technology blog website** where I share tutorials, guides, and practical knowledge related to web development and programming. This blog is focused on helping beginners and intermediate developers understand concepts with clear explanations and real-world examples.
 
 🔗 **Live Demo:**  
-👉 https://grand-gnome-80a2eb.netlify.app/
+👉 https://abhinavjaiswal.pythonanywhere.com/
 
 ---
 
